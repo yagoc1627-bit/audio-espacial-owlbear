@@ -1,14 +1,14 @@
 {
   "name": "Áudio Espacial",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "manifest_version": 1,
   "description": "Fontes de áudio por token, com volume atenuado pela distância.",
   "author": "Protótipo local",
-  "background_url": "./background.html",
+  "background_url": "https://yagoc1627-bit.github.io/audio-espacial-owlbear/background.html",
   "action": {
     "title": "Áudio Espacial",
     "icon": "https://www.owlbear.rodeo/favicon.ico",
-    "popover": "./index.html",
+    "popover": "https://yagoc1627-bit.github.io/audio-espacial-owlbear/index.html",
     "width": 420,
     "height": 640
   },
