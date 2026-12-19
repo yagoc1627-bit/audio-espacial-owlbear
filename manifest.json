@@ -1,0 +1,18 @@
+{
+  "name": "Áudio Espacial",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "Fontes de áudio por token, com volume atenuado pela distância.",
+  "author": "Protótipo local",
+  "background_url": "./background.html",
+  "action": {
+    "title": "Áudio Espacial",
+    "icon": "https://www.owlbear.rodeo/favicon.ico",
+    "popover": "./index.html",
+    "width": 420,
+    "height": 640
+  },
+  "permissions": [
+    { "name": "autoplay", "reason": "Permitir tentativa de áudio em loop no background; autoplay ainda pode ser bloqueado e o clique no popover não transfere gesto." }
+  ]
+}
